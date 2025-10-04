@@ -1,0 +1,45 @@
+QWidget {
+    background-color: #222222;
+    color: #ffffff;
+}
+
+QLineEdit {
+    background-color: #333333;
+    border: 1px solid #555555;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+QPushButton {
+    background-color: #444444;
+    border: 1px solid #555555;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+QPushButton:hover {
+    background-color: #555555;
+}
+
+QVBoxLayout {
+   border: 3px solid #555555;
+
+}
+
+QComboBox {
+    background-color: #333333;
+    border: 1px solid #555555;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+QSlider {
+    background-color: #333333;
+}
+
+QSlider::handle:horizontal {
+    background-color: #555555;
+    border: 1px solid #777777;
+    width: 15px;
+    border-radius: 10px;
+}
